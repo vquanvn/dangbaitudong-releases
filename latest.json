@@ -1,7 +1,7 @@
 {
-  "version": "1.1.5",
-  "downloadUrl": "https://raw.githubusercontent.com/vquanvn/dangbaitudong-releases/f48527842d86bad2fcfbde950607764b525d2b16/downloads/ZeniPost-Update-1.1.5.exe",
-  "sha256": "3428481d0a544abcf5a8e680615cfc94aa2fcb13227fac3d115e75865c22ef31",
-  "size": 311296,
-  "notes": "Bấm Tải bản cập nhật, thoát ZeniPost rồi chạy tệp vừa tải để nâng cấp. Từ bản 1.1.5, ZeniPost tự tải bản mới trong nền và cài ở lần mở ứng dụng kế tiếp sau khi tải xong."
+  "version": "1.1.65",
+  "downloadUrl": "https://raw.githubusercontent.com/vquanvn/dangbaitudong-releases/b83e0c384e0f029e34f3691b3e7a358265b82403/downloads/ZeniPost-Update-1.1.65.exe",
+  "sha256": "503c87daee902d7895f90efed6a5d36dbdc9c38126542e408d2382ec6897d3f7",
+  "size": 463872,
+  "notes": "Khắc phục tình trạng ZeniPost tự đăng xuất khi kết nối với máy chủ giấy phép bị gián đoạn. Ứng dụng giữ phiên hiện tại và tiếp tục chiến dịch theo lịch sau khi xác nhận lại quyền sử dụng. Bản cập nhật được tải trong nền và cài vào lần mở ZeniPost kế tiếp sau khi tải xong."
 }
