@@ -1,7 +1,7 @@
 {
-  "version": "1.1.65",
-  "downloadUrl": "https://raw.githubusercontent.com/vquanvn/dangbaitudong-releases/b83e0c384e0f029e34f3691b3e7a358265b82403/downloads/ZeniPost-Update-1.1.65.exe",
-  "sha256": "503c87daee902d7895f90efed6a5d36dbdc9c38126542e408d2382ec6897d3f7",
-  "size": 463872,
-  "notes": "Khắc phục tình trạng ZeniPost tự đăng xuất khi kết nối với máy chủ giấy phép bị gián đoạn. Ứng dụng giữ phiên hiện tại và tiếp tục chiến dịch theo lịch sau khi xác nhận lại quyền sử dụng. Bản cập nhật được tải trong nền và cài vào lần mở ZeniPost kế tiếp sau khi tải xong."
+  "version": "1.1.75",
+  "downloadUrl": "https://raw.githubusercontent.com/vquanvn/dangbaitudong-releases/512c4bf3cfcb9a80a802445e5dafa93d9ef37eba/downloads/ZeniPost-Update-1.1.75.exe",
+  "sha256": "3bbacf7d55c920ca1956188c1ce1c9d14077465abfd4989450d4991d7140c177",
+  "size": 468480,
+  "notes": "ZeniPost 1.1.75 cải tiến thanh điều hướng với hiệu ứng 3D, thu gọn menu và bỏ dòng tên tài khoản ở cuối thanh. Mục Lượt cần kiểm tra phân biệt đăng thất bại, chưa xác nhận và đã bỏ qua, có nút mở nhóm để kiểm tra trước khi đăng lại. Bản cập nhật tải trong nền và được cài khi mở lại ZeniPost sau khi tải xong."
 }
