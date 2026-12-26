@@ -1,7 +1,7 @@
 {
-  "version": "1.1.75",
-  "downloadUrl": "https://raw.githubusercontent.com/vquanvn/dangbaitudong-releases/512c4bf3cfcb9a80a802445e5dafa93d9ef37eba/downloads/ZeniPost-Update-1.1.75.exe",
-  "sha256": "3bbacf7d55c920ca1956188c1ce1c9d14077465abfd4989450d4991d7140c177",
-  "size": 468480,
-  "notes": "ZeniPost 1.1.75 cải tiến thanh điều hướng với hiệu ứng 3D, thu gọn menu và bỏ dòng tên tài khoản ở cuối thanh. Mục Lượt cần kiểm tra phân biệt đăng thất bại, chưa xác nhận và đã bỏ qua, có nút mở nhóm để kiểm tra trước khi đăng lại. Bản cập nhật tải trong nền và được cài khi mở lại ZeniPost sau khi tải xong."
+  "version": "1.1.99",
+  "downloadUrl": "https://raw.githubusercontent.com/vquanvn/dangbaitudong-releases/dca851c915db7325d695da3c90b7b0651d111323/downloads/ZeniPost-Update-1.1.99.exe",
+  "sha256": "a50200ade6daa44c306c19953aa7939c5cdafd7223dece3d5980da46e58a0f82",
+  "size": 542720,
+  "notes": "ZeniPost 1.1.99 tách Tin chính, Tin chờ và Bình luận trên trang Tổng quan. Bản này sửa lỗi đếm trùng hội thoại giữa hai hộp thư, bổ sung tìm kiếm và lọc tin mới theo tài khoản. Khi bật theo dõi, ứng dụng kiểm tra tin nhắn mỗi 15 giây. Số bình luận mới được tính từ lần kiểm tra đầu tiên của từng bài. Sau khi tải xong, hãy đóng và mở lại ZeniPost để cập nhật."
 }
